@@ -1,0 +1,38 @@
+[1.186s] Invoking command in '/mnt/c/ETH/Master_Thesis/ros_ws/build/gazebo_tutorial': CMAKE_PREFIX_PATH=${CMAKE_PREFIX_PATH}:/mnt/c/ETH/Master_Thesis/ros_ws/install/urdf_tutorial_r2d2:/mnt/c/ETH/Master_Thesis/ros_ws/install/py_pubsub:/opt/ros/humble /usr/bin/cmake --build /mnt/c/ETH/Master_Thesis/ros_ws/build/gazebo_tutorial -- -j16 -l16
+[3.572s] [100%] Built target joint_publisher
+[3.679s] Invoked command in '/mnt/c/ETH/Master_Thesis/ros_ws/build/gazebo_tutorial' returned '0': CMAKE_PREFIX_PATH=${CMAKE_PREFIX_PATH}:/mnt/c/ETH/Master_Thesis/ros_ws/install/urdf_tutorial_r2d2:/mnt/c/ETH/Master_Thesis/ros_ws/install/py_pubsub:/opt/ros/humble /usr/bin/cmake --build /mnt/c/ETH/Master_Thesis/ros_ws/build/gazebo_tutorial -- -j16 -l16
+[3.713s] Invoking command in '/mnt/c/ETH/Master_Thesis/ros_ws/build/gazebo_tutorial': CMAKE_PREFIX_PATH=${CMAKE_PREFIX_PATH}:/mnt/c/ETH/Master_Thesis/ros_ws/install/urdf_tutorial_r2d2:/mnt/c/ETH/Master_Thesis/ros_ws/install/py_pubsub:/opt/ros/humble /usr/bin/cmake --install /mnt/c/ETH/Master_Thesis/ros_ws/build/gazebo_tutorial
+[3.915s] -- Install configuration: ""
+[3.917s] -- Up-to-date: /mnt/c/ETH/Master_Thesis/ros_ws/install/gazebo_tutorial/lib/gazebo_tutorial/joint_publisher
+[3.925s] -- Up-to-date: /mnt/c/ETH/Master_Thesis/ros_ws/install/gazebo_tutorial/share/gazebo_tutorial/launch
+[3.935s] -- Up-to-date: /mnt/c/ETH/Master_Thesis/ros_ws/install/gazebo_tutorial/share/gazebo_tutorial/launch/gazebo.launch.py
+[3.948s] -- Up-to-date: /mnt/c/ETH/Master_Thesis/ros_ws/install/gazebo_tutorial/share/gazebo_tutorial/urdf
+[3.989s] -- Up-to-date: /mnt/c/ETH/Master_Thesis/ros_ws/install/gazebo_tutorial/share/gazebo_tutorial/urdf/teslabot.urdf.xacro
+[4.012s] -- Up-to-date: /mnt/c/ETH/Master_Thesis/ros_ws/install/gazebo_tutorial/share/gazebo_tutorial/config
+[4.054s] -- Up-to-date: /mnt/c/ETH/Master_Thesis/ros_ws/install/gazebo_tutorial/share/gazebo_tutorial/config/joint_controller.yaml
+[4.076s] -- Up-to-date: /mnt/c/ETH/Master_Thesis/ros_ws/install/gazebo_tutorial/share/gazebo_tutorial/meshes
+[4.115s] -- Up-to-date: /mnt/c/ETH/Master_Thesis/ros_ws/install/gazebo_tutorial/share/gazebo_tutorial/meshes/arm_lower.STL
+[4.146s] -- Up-to-date: /mnt/c/ETH/Master_Thesis/ros_ws/install/gazebo_tutorial/share/gazebo_tutorial/meshes/arm_upper.STL
+[4.177s] -- Up-to-date: /mnt/c/ETH/Master_Thesis/ros_ws/install/gazebo_tutorial/share/gazebo_tutorial/meshes/hand_left.STL
+[4.211s] -- Up-to-date: /mnt/c/ETH/Master_Thesis/ros_ws/install/gazebo_tutorial/share/gazebo_tutorial/meshes/hand_right.STL
+[4.241s] -- Up-to-date: /mnt/c/ETH/Master_Thesis/ros_ws/install/gazebo_tutorial/share/gazebo_tutorial/meshes/head.STL
+[4.273s] -- Up-to-date: /mnt/c/ETH/Master_Thesis/ros_ws/install/gazebo_tutorial/share/gazebo_tutorial/meshes/LICENSE.pdf
+[4.306s] -- Up-to-date: /mnt/c/ETH/Master_Thesis/ros_ws/install/gazebo_tutorial/share/gazebo_tutorial/meshes/lower_arm.STL
+[4.338s] -- Up-to-date: /mnt/c/ETH/Master_Thesis/ros_ws/install/gazebo_tutorial/share/gazebo_tutorial/meshes/shoulder.STL
+[4.370s] -- Up-to-date: /mnt/c/ETH/Master_Thesis/ros_ws/install/gazebo_tutorial/share/gazebo_tutorial/meshes/torso.STL
+[4.426s] -- Up-to-date: /mnt/c/ETH/Master_Thesis/ros_ws/install/gazebo_tutorial/share/ament_index/resource_index/package_run_dependencies/gazebo_tutorial
+[4.485s] -- Up-to-date: /mnt/c/ETH/Master_Thesis/ros_ws/install/gazebo_tutorial/share/ament_index/resource_index/parent_prefix_path/gazebo_tutorial
+[4.512s] -- Up-to-date: /mnt/c/ETH/Master_Thesis/ros_ws/install/gazebo_tutorial/share/gazebo_tutorial/environment/ament_prefix_path.sh
+[4.548s] -- Up-to-date: /mnt/c/ETH/Master_Thesis/ros_ws/install/gazebo_tutorial/share/gazebo_tutorial/environment/ament_prefix_path.dsv
+[4.574s] -- Up-to-date: /mnt/c/ETH/Master_Thesis/ros_ws/install/gazebo_tutorial/share/gazebo_tutorial/environment/path.sh
+[4.613s] -- Up-to-date: /mnt/c/ETH/Master_Thesis/ros_ws/install/gazebo_tutorial/share/gazebo_tutorial/environment/path.dsv
+[4.635s] -- Up-to-date: /mnt/c/ETH/Master_Thesis/ros_ws/install/gazebo_tutorial/share/gazebo_tutorial/local_setup.bash
+[4.661s] -- Up-to-date: /mnt/c/ETH/Master_Thesis/ros_ws/install/gazebo_tutorial/share/gazebo_tutorial/local_setup.sh
+[4.687s] -- Up-to-date: /mnt/c/ETH/Master_Thesis/ros_ws/install/gazebo_tutorial/share/gazebo_tutorial/local_setup.zsh
+[4.714s] -- Up-to-date: /mnt/c/ETH/Master_Thesis/ros_ws/install/gazebo_tutorial/share/gazebo_tutorial/local_setup.dsv
+[4.740s] -- Installing: /mnt/c/ETH/Master_Thesis/ros_ws/install/gazebo_tutorial/share/gazebo_tutorial/package.dsv
+[4.851s] -- Up-to-date: /mnt/c/ETH/Master_Thesis/ros_ws/install/gazebo_tutorial/share/ament_index/resource_index/packages/gazebo_tutorial
+[4.883s] -- Up-to-date: /mnt/c/ETH/Master_Thesis/ros_ws/install/gazebo_tutorial/share/gazebo_tutorial/cmake/gazebo_tutorialConfig.cmake
+[4.909s] -- Up-to-date: /mnt/c/ETH/Master_Thesis/ros_ws/install/gazebo_tutorial/share/gazebo_tutorial/cmake/gazebo_tutorialConfig-version.cmake
+[4.938s] -- Up-to-date: /mnt/c/ETH/Master_Thesis/ros_ws/install/gazebo_tutorial/share/gazebo_tutorial/package.xml
+[6.032s] Invoked command in '/mnt/c/ETH/Master_Thesis/ros_ws/build/gazebo_tutorial' returned '0': CMAKE_PREFIX_PATH=${CMAKE_PREFIX_PATH}:/mnt/c/ETH/Master_Thesis/ros_ws/install/urdf_tutorial_r2d2:/mnt/c/ETH/Master_Thesis/ros_ws/install/py_pubsub:/opt/ros/humble /usr/bin/cmake --install /mnt/c/ETH/Master_Thesis/ros_ws/build/gazebo_tutorial

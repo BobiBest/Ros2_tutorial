@@ -1,0 +1,35 @@
+[2.995s] Invoking command in '/mnt/c/ETH/Master_Thesis/ros_ws/build/wheeled_robot': CMAKE_PREFIX_PATH=${CMAKE_PREFIX_PATH}:/mnt/c/ETH/Master_Thesis/ros_ws/install/urdf_tutorial_r2d2:/mnt/c/ETH/Master_Thesis/ros_ws/install/py_pubsub:/opt/ros/humble /usr/bin/cmake --build /mnt/c/ETH/Master_Thesis/ros_ws/build/wheeled_robot -- -j16 -l16
+[3.349s] [35m[1mConsolidate compiler generated dependencies of target diff_drive_publisher[0m
+[4.082s] [100%] Built target diff_drive_publisher
+[5.797s] Invoked command in '/mnt/c/ETH/Master_Thesis/ros_ws/build/wheeled_robot' returned '0': CMAKE_PREFIX_PATH=${CMAKE_PREFIX_PATH}:/mnt/c/ETH/Master_Thesis/ros_ws/install/urdf_tutorial_r2d2:/mnt/c/ETH/Master_Thesis/ros_ws/install/py_pubsub:/opt/ros/humble /usr/bin/cmake --build /mnt/c/ETH/Master_Thesis/ros_ws/build/wheeled_robot -- -j16 -l16
+[5.840s] Invoking command in '/mnt/c/ETH/Master_Thesis/ros_ws/build/wheeled_robot': CMAKE_PREFIX_PATH=${CMAKE_PREFIX_PATH}:/mnt/c/ETH/Master_Thesis/ros_ws/install/urdf_tutorial_r2d2:/mnt/c/ETH/Master_Thesis/ros_ws/install/py_pubsub:/opt/ros/humble /usr/bin/cmake --install /mnt/c/ETH/Master_Thesis/ros_ws/build/wheeled_robot
+[5.864s] -- Install configuration: ""
+[5.874s] -- Up-to-date: /mnt/c/ETH/Master_Thesis/ros_ws/install/wheeled_robot/share/wheeled_robot/launch
+[5.902s] -- Up-to-date: /mnt/c/ETH/Master_Thesis/ros_ws/install/wheeled_robot/share/wheeled_robot/launch/gazebo.launch.py
+[5.917s] -- Up-to-date: /mnt/c/ETH/Master_Thesis/ros_ws/install/wheeled_robot/share/wheeled_robot/urdf
+[5.943s] -- Up-to-date: /mnt/c/ETH/Master_Thesis/ros_ws/install/wheeled_robot/share/wheeled_robot/urdf/cybertruck.urdf.xacro
+[5.960s] -- Up-to-date: /mnt/c/ETH/Master_Thesis/ros_ws/install/wheeled_robot/share/wheeled_robot/config
+[5.987s] -- Up-to-date: /mnt/c/ETH/Master_Thesis/ros_ws/install/wheeled_robot/share/wheeled_robot/config/diff_drive_controller.yaml
+[6.009s] -- Up-to-date: /mnt/c/ETH/Master_Thesis/ros_ws/install/wheeled_robot/share/wheeled_robot/config/plotjuggler_layout.xml
+[6.025s] -- Up-to-date: /mnt/c/ETH/Master_Thesis/ros_ws/install/wheeled_robot/share/wheeled_robot/meshes
+[6.055s] -- Up-to-date: /mnt/c/ETH/Master_Thesis/ros_ws/install/wheeled_robot/share/wheeled_robot/meshes/body.STL
+[6.076s] -- Up-to-date: /mnt/c/ETH/Master_Thesis/ros_ws/install/wheeled_robot/share/wheeled_robot/meshes/LICENSE.pdf
+[6.096s] -- Up-to-date: /mnt/c/ETH/Master_Thesis/ros_ws/install/wheeled_robot/share/wheeled_robot/meshes/wheel.STL
+[6.118s] -- Up-to-date: /mnt/c/ETH/Master_Thesis/ros_ws/install/wheeled_robot/share/wheeled_robot/meshes/window.STL
+[6.184s] -- Up-to-date: /mnt/c/ETH/Master_Thesis/ros_ws/install/wheeled_robot/lib/wheeled_robot/diff_drive_publisher
+[6.251s] -- Up-to-date: /mnt/c/ETH/Master_Thesis/ros_ws/install/wheeled_robot/share/ament_index/resource_index/package_run_dependencies/wheeled_robot
+[6.284s] -- Up-to-date: /mnt/c/ETH/Master_Thesis/ros_ws/install/wheeled_robot/share/ament_index/resource_index/parent_prefix_path/wheeled_robot
+[6.299s] -- Up-to-date: /mnt/c/ETH/Master_Thesis/ros_ws/install/wheeled_robot/share/wheeled_robot/environment/ament_prefix_path.sh
+[6.318s] -- Up-to-date: /mnt/c/ETH/Master_Thesis/ros_ws/install/wheeled_robot/share/wheeled_robot/environment/ament_prefix_path.dsv
+[6.333s] -- Up-to-date: /mnt/c/ETH/Master_Thesis/ros_ws/install/wheeled_robot/share/wheeled_robot/environment/path.sh
+[6.352s] -- Up-to-date: /mnt/c/ETH/Master_Thesis/ros_ws/install/wheeled_robot/share/wheeled_robot/environment/path.dsv
+[6.370s] -- Up-to-date: /mnt/c/ETH/Master_Thesis/ros_ws/install/wheeled_robot/share/wheeled_robot/local_setup.bash
+[6.389s] -- Up-to-date: /mnt/c/ETH/Master_Thesis/ros_ws/install/wheeled_robot/share/wheeled_robot/local_setup.sh
+[6.407s] -- Up-to-date: /mnt/c/ETH/Master_Thesis/ros_ws/install/wheeled_robot/share/wheeled_robot/local_setup.zsh
+[6.425s] -- Up-to-date: /mnt/c/ETH/Master_Thesis/ros_ws/install/wheeled_robot/share/wheeled_robot/local_setup.dsv
+[6.444s] -- Installing: /mnt/c/ETH/Master_Thesis/ros_ws/install/wheeled_robot/share/wheeled_robot/package.dsv
+[6.535s] -- Up-to-date: /mnt/c/ETH/Master_Thesis/ros_ws/install/wheeled_robot/share/ament_index/resource_index/packages/wheeled_robot
+[6.559s] -- Up-to-date: /mnt/c/ETH/Master_Thesis/ros_ws/install/wheeled_robot/share/wheeled_robot/cmake/wheeled_robotConfig.cmake
+[6.578s] -- Up-to-date: /mnt/c/ETH/Master_Thesis/ros_ws/install/wheeled_robot/share/wheeled_robot/cmake/wheeled_robotConfig-version.cmake
+[6.599s] -- Up-to-date: /mnt/c/ETH/Master_Thesis/ros_ws/install/wheeled_robot/share/wheeled_robot/package.xml
+[7.229s] Invoked command in '/mnt/c/ETH/Master_Thesis/ros_ws/build/wheeled_robot' returned '0': CMAKE_PREFIX_PATH=${CMAKE_PREFIX_PATH}:/mnt/c/ETH/Master_Thesis/ros_ws/install/urdf_tutorial_r2d2:/mnt/c/ETH/Master_Thesis/ros_ws/install/py_pubsub:/opt/ros/humble /usr/bin/cmake --install /mnt/c/ETH/Master_Thesis/ros_ws/build/wheeled_robot

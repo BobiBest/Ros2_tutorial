@@ -1,0 +1,10 @@
+/mnt/c/ETH/Master_Thesis/ros_ws/build/wheeled_robot/CMakeFiles/uninstall.dir
+/mnt/c/ETH/Master_Thesis/ros_ws/build/wheeled_robot/CMakeFiles/wheeled_robot_uninstall.dir
+/mnt/c/ETH/Master_Thesis/ros_ws/build/wheeled_robot/CMakeFiles/diff_drive_publisher.dir
+/mnt/c/ETH/Master_Thesis/ros_ws/build/wheeled_robot/CMakeFiles/test.dir
+/mnt/c/ETH/Master_Thesis/ros_ws/build/wheeled_robot/CMakeFiles/edit_cache.dir
+/mnt/c/ETH/Master_Thesis/ros_ws/build/wheeled_robot/CMakeFiles/rebuild_cache.dir
+/mnt/c/ETH/Master_Thesis/ros_ws/build/wheeled_robot/CMakeFiles/list_install_components.dir
+/mnt/c/ETH/Master_Thesis/ros_ws/build/wheeled_robot/CMakeFiles/install.dir
+/mnt/c/ETH/Master_Thesis/ros_ws/build/wheeled_robot/CMakeFiles/install/local.dir
+/mnt/c/ETH/Master_Thesis/ros_ws/build/wheeled_robot/CMakeFiles/install/strip.dir

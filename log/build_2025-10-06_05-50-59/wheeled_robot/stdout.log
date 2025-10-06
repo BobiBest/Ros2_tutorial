@@ -1,0 +1,31 @@
+[35m[1mConsolidate compiler generated dependencies of target diff_drive_publisher[0m
+[100%] Built target diff_drive_publisher
+-- Install configuration: ""
+-- Up-to-date: /mnt/c/ETH/Master_Thesis/ros_ws/install/wheeled_robot/share/wheeled_robot/launch
+-- Up-to-date: /mnt/c/ETH/Master_Thesis/ros_ws/install/wheeled_robot/share/wheeled_robot/launch/gazebo.launch.py
+-- Up-to-date: /mnt/c/ETH/Master_Thesis/ros_ws/install/wheeled_robot/share/wheeled_robot/urdf
+-- Up-to-date: /mnt/c/ETH/Master_Thesis/ros_ws/install/wheeled_robot/share/wheeled_robot/urdf/cybertruck.urdf.xacro
+-- Up-to-date: /mnt/c/ETH/Master_Thesis/ros_ws/install/wheeled_robot/share/wheeled_robot/config
+-- Up-to-date: /mnt/c/ETH/Master_Thesis/ros_ws/install/wheeled_robot/share/wheeled_robot/config/diff_drive_controller.yaml
+-- Up-to-date: /mnt/c/ETH/Master_Thesis/ros_ws/install/wheeled_robot/share/wheeled_robot/config/plotjuggler_layout.xml
+-- Up-to-date: /mnt/c/ETH/Master_Thesis/ros_ws/install/wheeled_robot/share/wheeled_robot/meshes
+-- Up-to-date: /mnt/c/ETH/Master_Thesis/ros_ws/install/wheeled_robot/share/wheeled_robot/meshes/body.STL
+-- Up-to-date: /mnt/c/ETH/Master_Thesis/ros_ws/install/wheeled_robot/share/wheeled_robot/meshes/LICENSE.pdf
+-- Up-to-date: /mnt/c/ETH/Master_Thesis/ros_ws/install/wheeled_robot/share/wheeled_robot/meshes/wheel.STL
+-- Up-to-date: /mnt/c/ETH/Master_Thesis/ros_ws/install/wheeled_robot/share/wheeled_robot/meshes/window.STL
+-- Up-to-date: /mnt/c/ETH/Master_Thesis/ros_ws/install/wheeled_robot/lib/wheeled_robot/diff_drive_publisher
+-- Up-to-date: /mnt/c/ETH/Master_Thesis/ros_ws/install/wheeled_robot/share/ament_index/resource_index/package_run_dependencies/wheeled_robot
+-- Up-to-date: /mnt/c/ETH/Master_Thesis/ros_ws/install/wheeled_robot/share/ament_index/resource_index/parent_prefix_path/wheeled_robot
+-- Up-to-date: /mnt/c/ETH/Master_Thesis/ros_ws/install/wheeled_robot/share/wheeled_robot/environment/ament_prefix_path.sh
+-- Up-to-date: /mnt/c/ETH/Master_Thesis/ros_ws/install/wheeled_robot/share/wheeled_robot/environment/ament_prefix_path.dsv
+-- Up-to-date: /mnt/c/ETH/Master_Thesis/ros_ws/install/wheeled_robot/share/wheeled_robot/environment/path.sh
+-- Up-to-date: /mnt/c/ETH/Master_Thesis/ros_ws/install/wheeled_robot/share/wheeled_robot/environment/path.dsv
+-- Up-to-date: /mnt/c/ETH/Master_Thesis/ros_ws/install/wheeled_robot/share/wheeled_robot/local_setup.bash
+-- Up-to-date: /mnt/c/ETH/Master_Thesis/ros_ws/install/wheeled_robot/share/wheeled_robot/local_setup.sh
+-- Up-to-date: /mnt/c/ETH/Master_Thesis/ros_ws/install/wheeled_robot/share/wheeled_robot/local_setup.zsh
+-- Up-to-date: /mnt/c/ETH/Master_Thesis/ros_ws/install/wheeled_robot/share/wheeled_robot/local_setup.dsv
+-- Installing: /mnt/c/ETH/Master_Thesis/ros_ws/install/wheeled_robot/share/wheeled_robot/package.dsv
+-- Up-to-date: /mnt/c/ETH/Master_Thesis/ros_ws/install/wheeled_robot/share/ament_index/resource_index/packages/wheeled_robot
+-- Up-to-date: /mnt/c/ETH/Master_Thesis/ros_ws/install/wheeled_robot/share/wheeled_robot/cmake/wheeled_robotConfig.cmake
+-- Up-to-date: /mnt/c/ETH/Master_Thesis/ros_ws/install/wheeled_robot/share/wheeled_robot/cmake/wheeled_robotConfig-version.cmake
+-- Up-to-date: /mnt/c/ETH/Master_Thesis/ros_ws/install/wheeled_robot/share/wheeled_robot/package.xml

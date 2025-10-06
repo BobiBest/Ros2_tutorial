@@ -1,0 +1,22 @@
+[6.985s] Invoking command in '/mnt/c/ETH/Master_Thesis/ros_ws/src/py_pubsub': PYTHONPATH=/mnt/c/ETH/Master_Thesis/ros_ws/build/py_pubsub/prefix_override:/usr/lib/python3/dist-packages/colcon_core/task/python/colcon_distutils_commands:/mnt/c/ETH/Master_Thesis/ros_ws/install/py_pubsub/lib/python3.10/site-packages:${PYTHONPATH} /usr/bin/python3 -W ignore:setup.py install is deprecated -W ignore:easy_install command is deprecated setup.py egg_info --egg-base ../../build/py_pubsub build --build-base /mnt/c/ETH/Master_Thesis/ros_ws/build/py_pubsub/build install --record /mnt/c/ETH/Master_Thesis/ros_ws/build/py_pubsub/install.log --single-version-externally-managed install_data
+[7.991s] running egg_info
+[7.998s] writing ../../build/py_pubsub/py_pubsub.egg-info/PKG-INFO
+[8.008s] writing dependency_links to ../../build/py_pubsub/py_pubsub.egg-info/dependency_links.txt
+[8.016s] writing entry points to ../../build/py_pubsub/py_pubsub.egg-info/entry_points.txt
+[8.022s] writing requirements to ../../build/py_pubsub/py_pubsub.egg-info/requires.txt
+[8.035s] writing top-level names to ../../build/py_pubsub/py_pubsub.egg-info/top_level.txt
+[8.085s] reading manifest file '../../build/py_pubsub/py_pubsub.egg-info/SOURCES.txt'
+[8.169s] writing manifest file '../../build/py_pubsub/py_pubsub.egg-info/SOURCES.txt'
+[8.173s] running build
+[8.174s] running build_py
+[8.222s] running install
+[8.223s] running install_lib
+[8.366s] running install_data
+[8.394s] running install_egg_info
+[8.410s] removing '/mnt/c/ETH/Master_Thesis/ros_ws/install/py_pubsub/lib/python3.10/site-packages/py_pubsub-0.0.0-py3.10.egg-info' (and everything under it)
+[8.473s] Copying ../../build/py_pubsub/py_pubsub.egg-info to /mnt/c/ETH/Master_Thesis/ros_ws/install/py_pubsub/lib/python3.10/site-packages/py_pubsub-0.0.0-py3.10.egg-info
+[8.732s] running install_scripts
+[8.827s] Installing listener script to /mnt/c/ETH/Master_Thesis/ros_ws/install/py_pubsub/lib/py_pubsub
+[8.851s] Installing talker script to /mnt/c/ETH/Master_Thesis/ros_ws/install/py_pubsub/lib/py_pubsub
+[8.877s] writing list of installed files to '/mnt/c/ETH/Master_Thesis/ros_ws/build/py_pubsub/install.log'
+[8.924s] Invoked command in '/mnt/c/ETH/Master_Thesis/ros_ws/src/py_pubsub' returned '0': PYTHONPATH=/mnt/c/ETH/Master_Thesis/ros_ws/build/py_pubsub/prefix_override:/usr/lib/python3/dist-packages/colcon_core/task/python/colcon_distutils_commands:/mnt/c/ETH/Master_Thesis/ros_ws/install/py_pubsub/lib/python3.10/site-packages:${PYTHONPATH} /usr/bin/python3 -W ignore:setup.py install is deprecated -W ignore:easy_install command is deprecated setup.py egg_info --egg-base ../../build/py_pubsub build --build-base /mnt/c/ETH/Master_Thesis/ros_ws/build/py_pubsub/build install --record /mnt/c/ETH/Master_Thesis/ros_ws/build/py_pubsub/install.log --single-version-externally-managed install_data

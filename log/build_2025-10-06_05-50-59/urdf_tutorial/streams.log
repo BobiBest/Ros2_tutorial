@@ -1,0 +1,40 @@
+[1.954s] Invoking command in '/mnt/c/ETH/Master_Thesis/ros_ws/build/urdf_tutorial': CMAKE_PREFIX_PATH=${CMAKE_PREFIX_PATH}:/mnt/c/ETH/Master_Thesis/ros_ws/install/urdf_tutorial_r2d2:/mnt/c/ETH/Master_Thesis/ros_ws/install/py_pubsub:/opt/ros/humble /usr/bin/cmake --build /mnt/c/ETH/Master_Thesis/ros_ws/build/urdf_tutorial -- -j16 -l16
+[3.126s] Invoked command in '/mnt/c/ETH/Master_Thesis/ros_ws/build/urdf_tutorial' returned '0': CMAKE_PREFIX_PATH=${CMAKE_PREFIX_PATH}:/mnt/c/ETH/Master_Thesis/ros_ws/install/urdf_tutorial_r2d2:/mnt/c/ETH/Master_Thesis/ros_ws/install/py_pubsub:/opt/ros/humble /usr/bin/cmake --build /mnt/c/ETH/Master_Thesis/ros_ws/build/urdf_tutorial -- -j16 -l16
+[3.173s] Invoking command in '/mnt/c/ETH/Master_Thesis/ros_ws/build/urdf_tutorial': CMAKE_PREFIX_PATH=${CMAKE_PREFIX_PATH}:/mnt/c/ETH/Master_Thesis/ros_ws/install/urdf_tutorial_r2d2:/mnt/c/ETH/Master_Thesis/ros_ws/install/py_pubsub:/opt/ros/humble /usr/bin/cmake --install /mnt/c/ETH/Master_Thesis/ros_ws/build/urdf_tutorial
+[3.330s] -- Install configuration: ""
+[3.332s] -- Execute custom install script
+[3.344s] -- Up-to-date symlink: /mnt/c/ETH/Master_Thesis/ros_ws/install/urdf_tutorial/share/urdf_tutorial/images/flexible.png
+[3.368s] -- Up-to-date symlink: /mnt/c/ETH/Master_Thesis/ros_ws/install/urdf_tutorial/share/urdf_tutorial/images/materials.png
+[3.412s] -- Up-to-date symlink: /mnt/c/ETH/Master_Thesis/ros_ws/install/urdf_tutorial/share/urdf_tutorial/images/multipleshapes.png
+[3.456s] -- Up-to-date symlink: /mnt/c/ETH/Master_Thesis/ros_ws/install/urdf_tutorial/share/urdf_tutorial/images/myfirst.png
+[3.497s] -- Up-to-date symlink: /mnt/c/ETH/Master_Thesis/ros_ws/install/urdf_tutorial/share/urdf_tutorial/images/origins.png
+[3.536s] -- Up-to-date symlink: /mnt/c/ETH/Master_Thesis/ros_ws/install/urdf_tutorial/share/urdf_tutorial/images/visual.png
+[3.591s] -- Up-to-date symlink: /mnt/c/ETH/Master_Thesis/ros_ws/install/urdf_tutorial/share/urdf_tutorial/launch/display.launch.py
+[3.667s] -- Up-to-date symlink: /mnt/c/ETH/Master_Thesis/ros_ws/install/urdf_tutorial/share/urdf_tutorial/meshes/Track_model.stl
+[3.712s] -- Up-to-date symlink: /mnt/c/ETH/Master_Thesis/ros_ws/install/urdf_tutorial/share/urdf_tutorial/meshes/l_finger.dae
+[3.754s] -- Up-to-date symlink: /mnt/c/ETH/Master_Thesis/ros_ws/install/urdf_tutorial/share/urdf_tutorial/meshes/l_finger_color.png
+[3.795s] -- Up-to-date symlink: /mnt/c/ETH/Master_Thesis/ros_ws/install/urdf_tutorial/share/urdf_tutorial/meshes/l_finger_tip.dae
+[3.839s] -- Up-to-date symlink: /mnt/c/ETH/Master_Thesis/ros_ws/install/urdf_tutorial/share/urdf_tutorial/meshes/l_finger_tip_color.png
+[3.898s] -- Up-to-date symlink: /mnt/c/ETH/Master_Thesis/ros_ws/install/urdf_tutorial/share/urdf_tutorial/rviz/urdf.rviz
+[3.981s] -- Up-to-date symlink: /mnt/c/ETH/Master_Thesis/ros_ws/install/urdf_tutorial/share/urdf_tutorial/urdf/01-simple-link.urdf
+[4.024s] -- Up-to-date symlink: /mnt/c/ETH/Master_Thesis/ros_ws/install/urdf_tutorial/share/urdf_tutorial/urdf/02-simple-joint.urdf
+[4.059s] -- Up-to-date symlink: /mnt/c/ETH/Master_Thesis/ros_ws/install/urdf_tutorial/share/urdf_tutorial/urdf/03-robot-example.urdf
+[4.096s] -- Up-to-date symlink: /mnt/c/ETH/Master_Thesis/ros_ws/install/urdf_tutorial/share/urdf_tutorial/urdf/04-robot-example-xacro-internal.urdf.xacro
+[4.131s] -- Up-to-date symlink: /mnt/c/ETH/Master_Thesis/ros_ws/install/urdf_tutorial/share/urdf_tutorial/urdf/05-robot-example-xacro-external.urdf.xacro
+[4.168s] -- Up-to-date symlink: /mnt/c/ETH/Master_Thesis/ros_ws/install/urdf_tutorial/share/urdf_tutorial/urdf/robot-parts.xacro
+[4.237s] -- Up-to-date symlink: /mnt/c/ETH/Master_Thesis/ros_ws/install/urdf_tutorial/share/ament_index/resource_index/package_run_dependencies/urdf_tutorial
+[4.310s] -- Up-to-date symlink: /mnt/c/ETH/Master_Thesis/ros_ws/install/urdf_tutorial/share/ament_index/resource_index/parent_prefix_path/urdf_tutorial
+[4.336s] -- Up-to-date symlink: /mnt/c/ETH/Master_Thesis/ros_ws/install/urdf_tutorial/share/urdf_tutorial/environment/ament_prefix_path.sh
+[4.370s] -- Up-to-date symlink: /mnt/c/ETH/Master_Thesis/ros_ws/install/urdf_tutorial/share/urdf_tutorial/environment/ament_prefix_path.dsv
+[4.391s] -- Up-to-date symlink: /mnt/c/ETH/Master_Thesis/ros_ws/install/urdf_tutorial/share/urdf_tutorial/environment/path.sh
+[4.419s] -- Up-to-date symlink: /mnt/c/ETH/Master_Thesis/ros_ws/install/urdf_tutorial/share/urdf_tutorial/environment/path.dsv
+[4.442s] -- Up-to-date symlink: /mnt/c/ETH/Master_Thesis/ros_ws/install/urdf_tutorial/share/urdf_tutorial/local_setup.bash
+[4.464s] -- Up-to-date symlink: /mnt/c/ETH/Master_Thesis/ros_ws/install/urdf_tutorial/share/urdf_tutorial/local_setup.sh
+[4.485s] -- Up-to-date symlink: /mnt/c/ETH/Master_Thesis/ros_ws/install/urdf_tutorial/share/urdf_tutorial/local_setup.zsh
+[4.511s] -- Up-to-date symlink: /mnt/c/ETH/Master_Thesis/ros_ws/install/urdf_tutorial/share/urdf_tutorial/local_setup.dsv
+[4.514s] -- Symlinking: /mnt/c/ETH/Master_Thesis/ros_ws/install/urdf_tutorial/share/urdf_tutorial/package.dsv
+[4.603s] -- Up-to-date symlink: /mnt/c/ETH/Master_Thesis/ros_ws/install/urdf_tutorial/share/ament_index/resource_index/packages/urdf_tutorial
+[4.630s] -- Up-to-date symlink: /mnt/c/ETH/Master_Thesis/ros_ws/install/urdf_tutorial/share/urdf_tutorial/cmake/urdf_tutorialConfig.cmake
+[4.661s] -- Up-to-date symlink: /mnt/c/ETH/Master_Thesis/ros_ws/install/urdf_tutorial/share/urdf_tutorial/cmake/urdf_tutorialConfig-version.cmake
+[4.680s] -- Up-to-date symlink: /mnt/c/ETH/Master_Thesis/ros_ws/install/urdf_tutorial/share/urdf_tutorial/package.xml
+[6.814s] Invoked command in '/mnt/c/ETH/Master_Thesis/ros_ws/build/urdf_tutorial' returned '0': CMAKE_PREFIX_PATH=${CMAKE_PREFIX_PATH}:/mnt/c/ETH/Master_Thesis/ros_ws/install/urdf_tutorial_r2d2:/mnt/c/ETH/Master_Thesis/ros_ws/install/py_pubsub:/opt/ros/humble /usr/bin/cmake --install /mnt/c/ETH/Master_Thesis/ros_ws/build/urdf_tutorial

@@ -1,0 +1,21 @@
+[1.260s] Invoking command in '/mnt/c/ETH/Master_Thesis/ros_ws/build/cpp_pubsub': CMAKE_PREFIX_PATH=${CMAKE_PREFIX_PATH}:/mnt/c/ETH/Master_Thesis/ros_ws/install/urdf_tutorial_r2d2:/mnt/c/ETH/Master_Thesis/ros_ws/install/py_pubsub:/opt/ros/humble /usr/bin/cmake --build /mnt/c/ETH/Master_Thesis/ros_ws/build/cpp_pubsub -- -j16 -l16
+[3.729s] Invoked command in '/mnt/c/ETH/Master_Thesis/ros_ws/build/cpp_pubsub' returned '0': CMAKE_PREFIX_PATH=${CMAKE_PREFIX_PATH}:/mnt/c/ETH/Master_Thesis/ros_ws/install/urdf_tutorial_r2d2:/mnt/c/ETH/Master_Thesis/ros_ws/install/py_pubsub:/opt/ros/humble /usr/bin/cmake --build /mnt/c/ETH/Master_Thesis/ros_ws/build/cpp_pubsub -- -j16 -l16
+[3.786s] Invoking command in '/mnt/c/ETH/Master_Thesis/ros_ws/build/cpp_pubsub': CMAKE_PREFIX_PATH=${CMAKE_PREFIX_PATH}:/mnt/c/ETH/Master_Thesis/ros_ws/install/urdf_tutorial_r2d2:/mnt/c/ETH/Master_Thesis/ros_ws/install/py_pubsub:/opt/ros/humble /usr/bin/cmake --install /mnt/c/ETH/Master_Thesis/ros_ws/build/cpp_pubsub
+[4.045s] -- Install configuration: ""
+[4.047s] -- Execute custom install script
+[4.048s] -- Up-to-date symlink: /mnt/c/ETH/Master_Thesis/ros_ws/install/cpp_pubsub/share/ament_index/resource_index/package_run_dependencies/cpp_pubsub
+[4.050s] -- Up-to-date symlink: /mnt/c/ETH/Master_Thesis/ros_ws/install/cpp_pubsub/share/ament_index/resource_index/parent_prefix_path/cpp_pubsub
+[4.052s] -- Up-to-date symlink: /mnt/c/ETH/Master_Thesis/ros_ws/install/cpp_pubsub/share/cpp_pubsub/environment/ament_prefix_path.sh
+[4.053s] -- Up-to-date symlink: /mnt/c/ETH/Master_Thesis/ros_ws/install/cpp_pubsub/share/cpp_pubsub/environment/ament_prefix_path.dsv
+[4.081s] -- Up-to-date symlink: /mnt/c/ETH/Master_Thesis/ros_ws/install/cpp_pubsub/share/cpp_pubsub/environment/path.sh
+[4.093s] -- Up-to-date symlink: /mnt/c/ETH/Master_Thesis/ros_ws/install/cpp_pubsub/share/cpp_pubsub/environment/path.dsv
+[4.123s] -- Up-to-date symlink: /mnt/c/ETH/Master_Thesis/ros_ws/install/cpp_pubsub/share/cpp_pubsub/local_setup.bash
+[4.156s] -- Up-to-date symlink: /mnt/c/ETH/Master_Thesis/ros_ws/install/cpp_pubsub/share/cpp_pubsub/local_setup.sh
+[4.189s] -- Up-to-date symlink: /mnt/c/ETH/Master_Thesis/ros_ws/install/cpp_pubsub/share/cpp_pubsub/local_setup.zsh
+[4.220s] -- Up-to-date symlink: /mnt/c/ETH/Master_Thesis/ros_ws/install/cpp_pubsub/share/cpp_pubsub/local_setup.dsv
+[4.235s] -- Symlinking: /mnt/c/ETH/Master_Thesis/ros_ws/install/cpp_pubsub/share/cpp_pubsub/package.dsv
+[4.361s] -- Up-to-date symlink: /mnt/c/ETH/Master_Thesis/ros_ws/install/cpp_pubsub/share/ament_index/resource_index/packages/cpp_pubsub
+[4.398s] -- Up-to-date symlink: /mnt/c/ETH/Master_Thesis/ros_ws/install/cpp_pubsub/share/cpp_pubsub/cmake/cpp_pubsubConfig.cmake
+[4.435s] -- Up-to-date symlink: /mnt/c/ETH/Master_Thesis/ros_ws/install/cpp_pubsub/share/cpp_pubsub/cmake/cpp_pubsubConfig-version.cmake
+[4.466s] -- Up-to-date symlink: /mnt/c/ETH/Master_Thesis/ros_ws/install/cpp_pubsub/share/cpp_pubsub/package.xml
+[4.473s] Invoked command in '/mnt/c/ETH/Master_Thesis/ros_ws/build/cpp_pubsub' returned '0': CMAKE_PREFIX_PATH=${CMAKE_PREFIX_PATH}:/mnt/c/ETH/Master_Thesis/ros_ws/install/urdf_tutorial_r2d2:/mnt/c/ETH/Master_Thesis/ros_ws/install/py_pubsub:/opt/ros/humble /usr/bin/cmake --install /mnt/c/ETH/Master_Thesis/ros_ws/build/cpp_pubsub

@@ -1,0 +1,244 @@
+[0.000000] (-) TimerEvent: {}
+[0.000634] (wheeled_robot) JobQueued: {'identifier': 'wheeled_robot', 'dependencies': OrderedDict()}
+[0.000889] (wheeled_robot) JobStarted: {'identifier': 'wheeled_robot'}
+[0.098088] (-) TimerEvent: {}
+[0.107986] (wheeled_robot) JobProgress: {'identifier': 'wheeled_robot', 'progress': 'cmake'}
+[0.145321] (wheeled_robot) JobProgress: {'identifier': 'wheeled_robot', 'progress': 'build'}
+[0.150070] (wheeled_robot) Command: {'cmd': ['/usr/bin/cmake', '--build', '/mnt/c/ETH/Master_Thesis/git/claudio/build/wheeled_robot', '--', '-j16', '-l16'], 'cwd': '/mnt/c/ETH/Master_Thesis/git/claudio/build/wheeled_robot', 'env': OrderedDict([('LESSOPEN', '| /usr/bin/lesspipe %s'), ('USER', 'claudio'), ('SHLVL', '1'), ('LD_LIBRARY_PATH', '/usr/lib/x86_64-linux-gnu/gazebo-11/plugins:/opt/ros/humble/opt/rviz_ogre_vendor/lib:/opt/ros/humble/lib/x86_64-linux-gnu:/opt/ros/humble/lib'), ('HOME', '/home/claudio'), ('ROS_PYTHON_VERSION', '3'), ('DBUS_SESSION_BUS_ADDRESS', 'unix:path=/run/user/1000/bus'), ('WSL_DISTRO_NAME', 'Ubuntu-22.04'), ('WAYLAND_DISPLAY', 'wayland-0'), ('COLCON_PREFIX_PATH', '/mnt/c/ETH/Master_Thesis/ros_ws/install'), ('ROS_DISTRO', 'humble'), ('LOGNAME', 'claudio'), ('NAME', 'Saitama'), ('WSL_INTEROP', '/run/WSL/317_interop'), ('PULSE_SERVER', 'unix:/mnt/wslg/PulseServer'), ('_', '/usr/bin/colcon'), ('ROS_VERSION', '2'), ('TERM', 'xterm-256color'), ('ROS_LOCALHOST_ONLY', '0'), ('PATH', '/opt/ros/humble/bin:/usr/local/sbin:/usr/local/bin:/usr/sbin:/usr/bin:/sbin:/bin:/usr/games:/usr/local/games:/usr/lib/wsl/lib:/mnt/c/Users/clnog/anaconda3:/mnt/c/Users/clnog/anaconda3/Library/mingw-w64/bin:/mnt/c/Users/clnog/anaconda3/Library/usr/bin:/mnt/c/Users/clnog/anaconda3/Library/bin:/mnt/c/Users/clnog/anaconda3/Scripts:/mnt/c/Users/clnog/anaconda3/bin:/mnt/c/Users/clnog/anaconda3/condabin:/mnt/c/Program Files (x86)/Common Files/Oracle/Java/java8path:/mnt/c/Program Files (x86)/Common Files/Oracle/Java/javapath:/mnt/c/Windows/system32:/mnt/c/Windows:/mnt/c/Windows/System32/Wbem:/mnt/c/Windows/System32/WindowsPowerShell/v1.0:/mnt/c/Windows/System32/OpenSSH:/mnt/c/Program Files (x86)/NVIDIA Corporation/PhysX/Common:/mnt/c/Program Files/NVIDIA Corporation/NVIDIA NvDLISR:/mnt/c/Program Files/MATLAB/R2023b/runtime/win64:/mnt/c/Program Files/MATLAB/R2023b/bin:/mnt/c/Program Files/MATLAB/R2023a/runtime/win64:/mnt/c/Program Files/MATLAB/R2023a/bin:/mnt/c/Program Files/dotnet:/mnt/c/Program Files/Wolfram Research/WolframScript:/mnt/c/Program Files/MATLAB/R2022b/runtime/win64:/mnt/c/Program Files/MATLAB/R2022b/bin:/mnt/c/Program Files/MATLAB/R2022a/runtime/win64:/mnt/c/Program Files/MATLAB/R2022a/bin:/mnt/c/Program Files/Git/cmd:/mnt/c/Program Files/PuTTY:/mnt/c/WINDOWS/system32:/mnt/c/WINDOWS:/mnt/c/WINDOWS/System32/Wbem:/mnt/c/WINDOWS/System32/WindowsPowerShell/v1.0:/mnt/c/WINDOWS/System32/OpenSSH:/mnt/c/Program Files/PLM/NX1988/CAPITALINTEGRATION/capitalnxremote:/mnt/c/Users/clnog/AppData/Local/Microsoft/WindowsApps:/mnt/c/Users/clnog/AppData/Local/Programs/Microsoft VS Code/bin:/mnt/c/Users/clnog/anaconda3:/mnt/c/Users/clnog/anaconda3/Scripts:/snap/bin'), ('WSL_PAC_URL', 'http://idwebhost-202-155.ethz.ch/wpad.dat'), ('XDG_RUNTIME_DIR', '/run/user/1000/'), ('DISPLAY', ':0'), ('LANG', 'en_US.UTF-8'), ('LS_COLORS', 'rs=0:di=01;34:ln=01;36:mh=00:pi=40;33:so=01;35:do=01;35:bd=40;33;01:cd=40;33;01:or=40;31;01:mi=00:su=37;41:sg=30;43:ca=30;41:tw=30;42:ow=34;42:st=37;44:ex=01;32:*.tar=01;31:*.tgz=01;31:*.arc=01;31:*.arj=01;31:*.taz=01;31:*.lha=01;31:*.lz4=01;31:*.lzh=01;31:*.lzma=01;31:*.tlz=01;31:*.txz=01;31:*.tzo=01;31:*.t7z=01;31:*.zip=01;31:*.z=01;31:*.dz=01;31:*.gz=01;31:*.lrz=01;31:*.lz=01;31:*.lzo=01;31:*.xz=01;31:*.zst=01;31:*.tzst=01;31:*.bz2=01;31:*.bz=01;31:*.tbz=01;31:*.tbz2=01;31:*.tz=01;31:*.deb=01;31:*.rpm=01;31:*.jar=01;31:*.war=01;31:*.ear=01;31:*.sar=01;31:*.rar=01;31:*.alz=01;31:*.ace=01;31:*.zoo=01;31:*.cpio=01;31:*.7z=01;31:*.rz=01;31:*.cab=01;31:*.wim=01;31:*.swm=01;31:*.dwm=01;31:*.esd=01;31:*.jpg=01;35:*.jpeg=01;35:*.mjpg=01;35:*.mjpeg=01;35:*.gif=01;35:*.bmp=01;35:*.pbm=01;35:*.pgm=01;35:*.ppm=01;35:*.tga=01;35:*.xbm=01;35:*.xpm=01;35:*.tif=01;35:*.tiff=01;35:*.png=01;35:*.svg=01;35:*.svgz=01;35:*.mng=01;35:*.pcx=01;35:*.mov=01;35:*.mpg=01;35:*.mpeg=01;35:*.m2v=01;35:*.mkv=01;35:*.webm=01;35:*.webp=01;35:*.ogm=01;35:*.mp4=01;35:*.m4v=01;35:*.mp4v=01;35:*.vob=01;35:*.qt=01;35:*.nuv=01;35:*.wmv=01;35:*.asf=01;35:*.rm=01;35:*.rmvb=01;35:*.flc=01;35:*.avi=01;35:*.fli=01;35:*.flv=01;35:*.gl=01;35:*.dl=01;35:*.xcf=01;35:*.xwd=01;35:*.yuv=01;35:*.cgm=01;35:*.emf=01;35:*.ogv=01;35:*.ogx=01;35:*.aac=00;36:*.au=00;36:*.flac=00;36:*.m4a=00;36:*.mid=00;36:*.midi=00;36:*.mka=00;36:*.mp3=00;36:*.mpc=00;36:*.ogg=00;36:*.ra=00;36:*.wav=00;36:*.oga=00;36:*.opus=00;36:*.spx=00;36:*.xspf=00;36:'), ('AMENT_PREFIX_PATH', '/mnt/c/ETH/Master_Thesis/ros_ws/install/wheeled_robot:/opt/ros/humble'), ('SHELL', '/bin/bash'), ('LESSCLOSE', '/usr/bin/lesspipe %s %s'), ('PWD', '/mnt/c/ETH/Master_Thesis/git/claudio/build/wheeled_robot'), ('XDG_DATA_DIRS', '/usr/local/share:/usr/share:/var/lib/snapd/desktop'), ('PYTHONPATH', '/opt/ros/humble/lib/python3.10/site-packages:/opt/ros/humble/local/lib/python3.10/dist-packages'), ('COLCON', '1'), ('WSL2_GUI_APPS_ENABLED', '1'), ('HOSTTYPE', 'x86_64'), ('CMAKE_PREFIX_PATH', '/mnt/c/ETH/Master_Thesis/ros_ws/install/wheeled_robot:/opt/ros/humble'), ('WSLENV', '')]), 'shell': False}
+[0.191585] (wheeled_robot) StderrLine: {'line': b'\x1b[0mCMake Error: The current CMakeCache.txt directory /mnt/c/ETH/Master_Thesis/git/claudio/build/wheeled_robot/CMakeCache.txt is different than the directory /mnt/c/ETH/Master_Thesis/ros_ws/build/wheeled_robot where CMakeCache.txt was created. This may result in binaries being created in the wrong place. If you are not sure, reedit the CMakeCache.txt\x1b[0m\n'}
+[0.198226] (-) TimerEvent: {}
+[0.298783] (-) TimerEvent: {}
+[0.399464] (-) TimerEvent: {}
+[0.500301] (-) TimerEvent: {}
+[0.516693] (wheeled_robot) StdoutLine: {'line': b'-- Found ament_cmake: 1.3.12 (/opt/ros/humble/share/ament_cmake/cmake)\n'}
+[0.600495] (-) TimerEvent: {}
+[0.701163] (-) TimerEvent: {}
+[0.801899] (-) TimerEvent: {}
+[0.841358] (wheeled_robot) StdoutLine: {'line': b'-- Found geometry_msgs: 4.9.0 (/opt/ros/humble/share/geometry_msgs/cmake)\n'}
+[0.902126] (-) TimerEvent: {}
+[1.003060] (-) TimerEvent: {}
+[1.103723] (-) TimerEvent: {}
+[1.117568] (wheeled_robot) StdoutLine: {'line': b'-- Found rosidl_generator_c: 3.1.7 (/opt/ros/humble/share/rosidl_generator_c/cmake)\n'}
+[1.122111] (wheeled_robot) StdoutLine: {'line': b'-- Found rosidl_adapter: 3.1.7 (/opt/ros/humble/share/rosidl_adapter/cmake)\n'}
+[1.133619] (wheeled_robot) StdoutLine: {'line': b'-- Found rosidl_generator_cpp: 3.1.7 (/opt/ros/humble/share/rosidl_generator_cpp/cmake)\n'}
+[1.155279] (wheeled_robot) StdoutLine: {'line': b'-- Using all available rosidl_typesupport_c: rosidl_typesupport_fastrtps_c;rosidl_typesupport_introspection_c\n'}
+[1.180764] (wheeled_robot) StdoutLine: {'line': b'-- Using all available rosidl_typesupport_cpp: rosidl_typesupport_fastrtps_cpp;rosidl_typesupport_introspection_cpp\n'}
+[1.203847] (-) TimerEvent: {}
+[1.237452] (wheeled_robot) StdoutLine: {'line': b'-- Found rclcpp: 16.0.14 (/opt/ros/humble/share/rclcpp/cmake)\n'}
+[1.287473] (wheeled_robot) StdoutLine: {'line': b'-- Found rmw_implementation_cmake: 6.1.2 (/opt/ros/humble/share/rmw_implementation_cmake/cmake)\n'}
+[1.297513] (wheeled_robot) StdoutLine: {'line': b'-- Found rmw_fastrtps_cpp: 6.2.8 (/opt/ros/humble/share/rmw_fastrtps_cpp/cmake)\n'}
+[1.303972] (-) TimerEvent: {}
+[1.404585] (-) TimerEvent: {}
+[1.505249] (-) TimerEvent: {}
+[1.605940] (-) TimerEvent: {}
+[1.706554] (-) TimerEvent: {}
+[1.807140] (-) TimerEvent: {}
+[1.907814] (-) TimerEvent: {}
+[2.008422] (-) TimerEvent: {}
+[2.109081] (-) TimerEvent: {}
+[2.209794] (-) TimerEvent: {}
+[2.310674] (-) TimerEvent: {}
+[2.411442] (-) TimerEvent: {}
+[2.512048] (-) TimerEvent: {}
+[2.612666] (-) TimerEvent: {}
+[2.713316] (-) TimerEvent: {}
+[2.813926] (-) TimerEvent: {}
+[2.914574] (-) TimerEvent: {}
+[3.015187] (-) TimerEvent: {}
+[3.115892] (-) TimerEvent: {}
+[3.216522] (-) TimerEvent: {}
+[3.317183] (-) TimerEvent: {}
+[3.417891] (-) TimerEvent: {}
+[3.518629] (-) TimerEvent: {}
+[3.619312] (-) TimerEvent: {}
+[3.720072] (-) TimerEvent: {}
+[3.820904] (-) TimerEvent: {}
+[3.921609] (-) TimerEvent: {}
+[4.022224] (-) TimerEvent: {}
+[4.122907] (-) TimerEvent: {}
+[4.223542] (-) TimerEvent: {}
+[4.324241] (-) TimerEvent: {}
+[4.424952] (-) TimerEvent: {}
+[4.525590] (-) TimerEvent: {}
+[4.626353] (-) TimerEvent: {}
+[4.727079] (-) TimerEvent: {}
+[4.827936] (-) TimerEvent: {}
+[4.928771] (-) TimerEvent: {}
+[5.029363] (-) TimerEvent: {}
+[5.129992] (-) TimerEvent: {}
+[5.230626] (-) TimerEvent: {}
+[5.331261] (-) TimerEvent: {}
+[5.431860] (-) TimerEvent: {}
+[5.532564] (-) TimerEvent: {}
+[5.633434] (-) TimerEvent: {}
+[5.734144] (-) TimerEvent: {}
+[5.834921] (-) TimerEvent: {}
+[5.935623] (-) TimerEvent: {}
+[6.036306] (-) TimerEvent: {}
+[6.137052] (-) TimerEvent: {}
+[6.237877] (-) TimerEvent: {}
+[6.338519] (-) TimerEvent: {}
+[6.439233] (-) TimerEvent: {}
+[6.539889] (-) TimerEvent: {}
+[6.640552] (-) TimerEvent: {}
+[6.741181] (-) TimerEvent: {}
+[6.841889] (-) TimerEvent: {}
+[6.942530] (-) TimerEvent: {}
+[7.043206] (-) TimerEvent: {}
+[7.143813] (-) TimerEvent: {}
+[7.244431] (-) TimerEvent: {}
+[7.345125] (-) TimerEvent: {}
+[7.445819] (-) TimerEvent: {}
+[7.546502] (-) TimerEvent: {}
+[7.647177] (-) TimerEvent: {}
+[7.747918] (-) TimerEvent: {}
+[7.848545] (-) TimerEvent: {}
+[7.949200] (-) TimerEvent: {}
+[8.050080] (-) TimerEvent: {}
+[8.150849] (-) TimerEvent: {}
+[8.251419] (-) TimerEvent: {}
+[8.352144] (-) TimerEvent: {}
+[8.452816] (-) TimerEvent: {}
+[8.553410] (-) TimerEvent: {}
+[8.654269] (-) TimerEvent: {}
+[8.754967] (-) TimerEvent: {}
+[8.855594] (-) TimerEvent: {}
+[8.956268] (-) TimerEvent: {}
+[9.056900] (-) TimerEvent: {}
+[9.157668] (-) TimerEvent: {}
+[9.258245] (-) TimerEvent: {}
+[9.358905] (-) TimerEvent: {}
+[9.459607] (-) TimerEvent: {}
+[9.560379] (-) TimerEvent: {}
+[9.661182] (-) TimerEvent: {}
+[9.761863] (-) TimerEvent: {}
+[9.862552] (-) TimerEvent: {}
+[9.963156] (-) TimerEvent: {}
+[10.063796] (-) TimerEvent: {}
+[10.164426] (-) TimerEvent: {}
+[10.265066] (-) TimerEvent: {}
+[10.365680] (-) TimerEvent: {}
+[10.466292] (-) TimerEvent: {}
+[10.566910] (-) TimerEvent: {}
+[10.667542] (-) TimerEvent: {}
+[10.768185] (-) TimerEvent: {}
+[10.868935] (-) TimerEvent: {}
+[10.971091] (-) TimerEvent: {}
+[11.018340] (wheeled_robot) StdoutLine: {'line': b"-- Using RMW implementation 'rmw_fastrtps_cpp' as default\n"}
+[11.071255] (-) TimerEvent: {}
+[11.096871] (wheeled_robot) StdoutLine: {'line': b'-- Found ament_lint_auto: 0.12.14 (/opt/ros/humble/share/ament_lint_auto/cmake)\n'}
+[11.171414] (-) TimerEvent: {}
+[11.272089] (-) TimerEvent: {}
+[11.372730] (-) TimerEvent: {}
+[11.473361] (-) TimerEvent: {}
+[11.574214] (-) TimerEvent: {}
+[11.674874] (-) TimerEvent: {}
+[11.775545] (-) TimerEvent: {}
+[11.876190] (-) TimerEvent: {}
+[11.976870] (-) TimerEvent: {}
+[12.077571] (-) TimerEvent: {}
+[12.178227] (-) TimerEvent: {}
+[12.278854] (-) TimerEvent: {}
+[12.379489] (-) TimerEvent: {}
+[12.447887] (wheeled_robot) StdoutLine: {'line': b"-- Added test 'cppcheck' to perform static code analysis on C / C++ code\n"}
+[12.449080] (wheeled_robot) StdoutLine: {'line': b'-- Configured cppcheck include dirs: \n'}
+[12.449917] (wheeled_robot) StdoutLine: {'line': b'-- Configured cppcheck exclude dirs and/or files: \n'}
+[12.479622] (-) TimerEvent: {}
+[12.558407] (wheeled_robot) StdoutLine: {'line': b"-- Added test 'flake8' to check Python code syntax and style conventions\n"}
+[12.579745] (-) TimerEvent: {}
+[12.680306] (-) TimerEvent: {}
+[12.764566] (wheeled_robot) StdoutLine: {'line': b"-- Added test 'lint_cmake' to check CMake code style\n"}
+[12.780437] (-) TimerEvent: {}
+[12.870501] (wheeled_robot) StdoutLine: {'line': b"-- Added test 'pep257' to check Python code against some of the docstring style conventions in PEP 257\n"}
+[12.880598] (-) TimerEvent: {}
+[12.981272] (-) TimerEvent: {}
+[13.081961] (-) TimerEvent: {}
+[13.182562] (-) TimerEvent: {}
+[13.283219] (-) TimerEvent: {}
+[13.383892] (-) TimerEvent: {}
+[13.484573] (-) TimerEvent: {}
+[13.585237] (-) TimerEvent: {}
+[13.670194] (wheeled_robot) StdoutLine: {'line': b"-- Added test 'uncrustify' to check C / C++ code style\n"}
+[13.671110] (wheeled_robot) StdoutLine: {'line': b'-- Configured uncrustify additional arguments: \n'}
+[13.685355] (-) TimerEvent: {}
+[13.778614] (wheeled_robot) StdoutLine: {'line': b"-- Added test 'xmllint' to check XML markup files\n"}
+[13.785459] (-) TimerEvent: {}
+[13.886107] (-) TimerEvent: {}
+[13.949052] (wheeled_robot) StdoutLine: {'line': b'-- Configuring done\n'}
+[13.986263] (-) TimerEvent: {}
+[14.086849] (-) TimerEvent: {}
+[14.187534] (-) TimerEvent: {}
+[14.288182] (-) TimerEvent: {}
+[14.388877] (-) TimerEvent: {}
+[14.489543] (-) TimerEvent: {}
+[14.590203] (-) TimerEvent: {}
+[14.676103] (wheeled_robot) StdoutLine: {'line': b'-- Generating done\n'}
+[14.690363] (-) TimerEvent: {}
+[14.790997] (-) TimerEvent: {}
+[14.891642] (-) TimerEvent: {}
+[14.992264] (-) TimerEvent: {}
+[15.039378] (wheeled_robot) StdoutLine: {'line': b'-- Build files have been written to: /mnt/c/ETH/Master_Thesis/ros_ws/build/wheeled_robot\n'}
+[15.092480] (-) TimerEvent: {}
+[15.193074] (-) TimerEvent: {}
+[15.209038] (wheeled_robot) StdoutLine: {'line': b'\x1b[35m\x1b[1mConsolidate compiler generated dependencies of target diff_drive_publisher\x1b[0m\n'}
+[15.293232] (-) TimerEvent: {}
+[15.393917] (-) TimerEvent: {}
+[15.494653] (-) TimerEvent: {}
+[15.595393] (-) TimerEvent: {}
+[15.680703] (wheeled_robot) StdoutLine: {'line': b'[100%] Built target diff_drive_publisher\n'}
+[15.695554] (-) TimerEvent: {}
+[15.728699] (wheeled_robot) CommandEnded: {'returncode': 0}
+[15.764086] (wheeled_robot) JobProgress: {'identifier': 'wheeled_robot', 'progress': 'install'}
+[15.780852] (wheeled_robot) Command: {'cmd': ['/usr/bin/cmake', '--install', '/mnt/c/ETH/Master_Thesis/git/claudio/build/wheeled_robot'], 'cwd': '/mnt/c/ETH/Master_Thesis/git/claudio/build/wheeled_robot', 'env': OrderedDict([('LESSOPEN', '| /usr/bin/lesspipe %s'), ('USER', 'claudio'), ('SHLVL', '1'), ('LD_LIBRARY_PATH', '/usr/lib/x86_64-linux-gnu/gazebo-11/plugins:/opt/ros/humble/opt/rviz_ogre_vendor/lib:/opt/ros/humble/lib/x86_64-linux-gnu:/opt/ros/humble/lib'), ('HOME', '/home/claudio'), ('ROS_PYTHON_VERSION', '3'), ('DBUS_SESSION_BUS_ADDRESS', 'unix:path=/run/user/1000/bus'), ('WSL_DISTRO_NAME', 'Ubuntu-22.04'), ('WAYLAND_DISPLAY', 'wayland-0'), ('COLCON_PREFIX_PATH', '/mnt/c/ETH/Master_Thesis/ros_ws/install'), ('ROS_DISTRO', 'humble'), ('LOGNAME', 'claudio'), ('NAME', 'Saitama'), ('WSL_INTEROP', '/run/WSL/317_interop'), ('PULSE_SERVER', 'unix:/mnt/wslg/PulseServer'), ('_', '/usr/bin/colcon'), ('ROS_VERSION', '2'), ('TERM', 'xterm-256color'), ('ROS_LOCALHOST_ONLY', '0'), ('PATH', '/opt/ros/humble/bin:/usr/local/sbin:/usr/local/bin:/usr/sbin:/usr/bin:/sbin:/bin:/usr/games:/usr/local/games:/usr/lib/wsl/lib:/mnt/c/Users/clnog/anaconda3:/mnt/c/Users/clnog/anaconda3/Library/mingw-w64/bin:/mnt/c/Users/clnog/anaconda3/Library/usr/bin:/mnt/c/Users/clnog/anaconda3/Library/bin:/mnt/c/Users/clnog/anaconda3/Scripts:/mnt/c/Users/clnog/anaconda3/bin:/mnt/c/Users/clnog/anaconda3/condabin:/mnt/c/Program Files (x86)/Common Files/Oracle/Java/java8path:/mnt/c/Program Files (x86)/Common Files/Oracle/Java/javapath:/mnt/c/Windows/system32:/mnt/c/Windows:/mnt/c/Windows/System32/Wbem:/mnt/c/Windows/System32/WindowsPowerShell/v1.0:/mnt/c/Windows/System32/OpenSSH:/mnt/c/Program Files (x86)/NVIDIA Corporation/PhysX/Common:/mnt/c/Program Files/NVIDIA Corporation/NVIDIA NvDLISR:/mnt/c/Program Files/MATLAB/R2023b/runtime/win64:/mnt/c/Program Files/MATLAB/R2023b/bin:/mnt/c/Program Files/MATLAB/R2023a/runtime/win64:/mnt/c/Program Files/MATLAB/R2023a/bin:/mnt/c/Program Files/dotnet:/mnt/c/Program Files/Wolfram Research/WolframScript:/mnt/c/Program Files/MATLAB/R2022b/runtime/win64:/mnt/c/Program Files/MATLAB/R2022b/bin:/mnt/c/Program Files/MATLAB/R2022a/runtime/win64:/mnt/c/Program Files/MATLAB/R2022a/bin:/mnt/c/Program Files/Git/cmd:/mnt/c/Program Files/PuTTY:/mnt/c/WINDOWS/system32:/mnt/c/WINDOWS:/mnt/c/WINDOWS/System32/Wbem:/mnt/c/WINDOWS/System32/WindowsPowerShell/v1.0:/mnt/c/WINDOWS/System32/OpenSSH:/mnt/c/Program Files/PLM/NX1988/CAPITALINTEGRATION/capitalnxremote:/mnt/c/Users/clnog/AppData/Local/Microsoft/WindowsApps:/mnt/c/Users/clnog/AppData/Local/Programs/Microsoft VS Code/bin:/mnt/c/Users/clnog/anaconda3:/mnt/c/Users/clnog/anaconda3/Scripts:/snap/bin'), ('WSL_PAC_URL', 'http://idwebhost-202-155.ethz.ch/wpad.dat'), ('XDG_RUNTIME_DIR', '/run/user/1000/'), ('DISPLAY', ':0'), ('LANG', 'en_US.UTF-8'), ('LS_COLORS', 'rs=0:di=01;34:ln=01;36:mh=00:pi=40;33:so=01;35:do=01;35:bd=40;33;01:cd=40;33;01:or=40;31;01:mi=00:su=37;41:sg=30;43:ca=30;41:tw=30;42:ow=34;42:st=37;44:ex=01;32:*.tar=01;31:*.tgz=01;31:*.arc=01;31:*.arj=01;31:*.taz=01;31:*.lha=01;31:*.lz4=01;31:*.lzh=01;31:*.lzma=01;31:*.tlz=01;31:*.txz=01;31:*.tzo=01;31:*.t7z=01;31:*.zip=01;31:*.z=01;31:*.dz=01;31:*.gz=01;31:*.lrz=01;31:*.lz=01;31:*.lzo=01;31:*.xz=01;31:*.zst=01;31:*.tzst=01;31:*.bz2=01;31:*.bz=01;31:*.tbz=01;31:*.tbz2=01;31:*.tz=01;31:*.deb=01;31:*.rpm=01;31:*.jar=01;31:*.war=01;31:*.ear=01;31:*.sar=01;31:*.rar=01;31:*.alz=01;31:*.ace=01;31:*.zoo=01;31:*.cpio=01;31:*.7z=01;31:*.rz=01;31:*.cab=01;31:*.wim=01;31:*.swm=01;31:*.dwm=01;31:*.esd=01;31:*.jpg=01;35:*.jpeg=01;35:*.mjpg=01;35:*.mjpeg=01;35:*.gif=01;35:*.bmp=01;35:*.pbm=01;35:*.pgm=01;35:*.ppm=01;35:*.tga=01;35:*.xbm=01;35:*.xpm=01;35:*.tif=01;35:*.tiff=01;35:*.png=01;35:*.svg=01;35:*.svgz=01;35:*.mng=01;35:*.pcx=01;35:*.mov=01;35:*.mpg=01;35:*.mpeg=01;35:*.m2v=01;35:*.mkv=01;35:*.webm=01;35:*.webp=01;35:*.ogm=01;35:*.mp4=01;35:*.m4v=01;35:*.mp4v=01;35:*.vob=01;35:*.qt=01;35:*.nuv=01;35:*.wmv=01;35:*.asf=01;35:*.rm=01;35:*.rmvb=01;35:*.flc=01;35:*.avi=01;35:*.fli=01;35:*.flv=01;35:*.gl=01;35:*.dl=01;35:*.xcf=01;35:*.xwd=01;35:*.yuv=01;35:*.cgm=01;35:*.emf=01;35:*.ogv=01;35:*.ogx=01;35:*.aac=00;36:*.au=00;36:*.flac=00;36:*.m4a=00;36:*.mid=00;36:*.midi=00;36:*.mka=00;36:*.mp3=00;36:*.mpc=00;36:*.ogg=00;36:*.ra=00;36:*.wav=00;36:*.oga=00;36:*.opus=00;36:*.spx=00;36:*.xspf=00;36:'), ('AMENT_PREFIX_PATH', '/mnt/c/ETH/Master_Thesis/ros_ws/install/wheeled_robot:/opt/ros/humble'), ('SHELL', '/bin/bash'), ('LESSCLOSE', '/usr/bin/lesspipe %s %s'), ('PWD', '/mnt/c/ETH/Master_Thesis/git/claudio/build/wheeled_robot'), ('XDG_DATA_DIRS', '/usr/local/share:/usr/share:/var/lib/snapd/desktop'), ('PYTHONPATH', '/opt/ros/humble/lib/python3.10/site-packages:/opt/ros/humble/local/lib/python3.10/dist-packages'), ('COLCON', '1'), ('WSL2_GUI_APPS_ENABLED', '1'), ('HOSTTYPE', 'x86_64'), ('CMAKE_PREFIX_PATH', '/mnt/c/ETH/Master_Thesis/ros_ws/install/wheeled_robot:/opt/ros/humble'), ('WSLENV', '')]), 'shell': False}
+[15.795725] (-) TimerEvent: {}
+[15.803513] (wheeled_robot) StdoutLine: {'line': b'-- Install configuration: ""\n'}
+[15.816156] (wheeled_robot) StdoutLine: {'line': b'-- Up-to-date: /mnt/c/ETH/Master_Thesis/ros_ws/install/wheeled_robot/share/wheeled_robot/launch\n'}
+[15.849042] (wheeled_robot) StdoutLine: {'line': b'-- Up-to-date: /mnt/c/ETH/Master_Thesis/ros_ws/install/wheeled_robot/share/wheeled_robot/launch/gazebo.launch.py\n'}
+[15.868160] (wheeled_robot) StdoutLine: {'line': b'-- Up-to-date: /mnt/c/ETH/Master_Thesis/ros_ws/install/wheeled_robot/share/wheeled_robot/urdf\n'}
+[15.895871] (-) TimerEvent: {}
+[15.903684] (wheeled_robot) StdoutLine: {'line': b'-- Up-to-date: /mnt/c/ETH/Master_Thesis/ros_ws/install/wheeled_robot/share/wheeled_robot/urdf/cybertruck.urdf.xacro\n'}
+[15.923511] (wheeled_robot) StdoutLine: {'line': b'-- Up-to-date: /mnt/c/ETH/Master_Thesis/ros_ws/install/wheeled_robot/share/wheeled_robot/config\n'}
+[15.955860] (wheeled_robot) StdoutLine: {'line': b'-- Up-to-date: /mnt/c/ETH/Master_Thesis/ros_ws/install/wheeled_robot/share/wheeled_robot/config/diff_drive_controller.yaml\n'}
+[15.980018] (wheeled_robot) StdoutLine: {'line': b'-- Up-to-date: /mnt/c/ETH/Master_Thesis/ros_ws/install/wheeled_robot/share/wheeled_robot/config/plotjuggler_layout.xml\n'}
+[15.995987] (-) TimerEvent: {}
+[15.998173] (wheeled_robot) StdoutLine: {'line': b'-- Up-to-date: /mnt/c/ETH/Master_Thesis/ros_ws/install/wheeled_robot/share/wheeled_robot/meshes\n'}
+[16.030427] (wheeled_robot) StdoutLine: {'line': b'-- Up-to-date: /mnt/c/ETH/Master_Thesis/ros_ws/install/wheeled_robot/share/wheeled_robot/meshes/body.STL\n'}
+[16.054543] (wheeled_robot) StdoutLine: {'line': b'-- Up-to-date: /mnt/c/ETH/Master_Thesis/ros_ws/install/wheeled_robot/share/wheeled_robot/meshes/LICENSE.pdf\n'}
+[16.079399] (wheeled_robot) StdoutLine: {'line': b'-- Up-to-date: /mnt/c/ETH/Master_Thesis/ros_ws/install/wheeled_robot/share/wheeled_robot/meshes/wheel.STL\n'}
+[16.096118] (-) TimerEvent: {}
+[16.103441] (wheeled_robot) StdoutLine: {'line': b'-- Up-to-date: /mnt/c/ETH/Master_Thesis/ros_ws/install/wheeled_robot/share/wheeled_robot/meshes/window.STL\n'}
+[16.178717] (wheeled_robot) StdoutLine: {'line': b'-- Up-to-date: /mnt/c/ETH/Master_Thesis/ros_ws/install/wheeled_robot/lib/wheeled_robot/diff_drive_publisher\n'}
+[16.196251] (-) TimerEvent: {}
+[16.258893] (wheeled_robot) StdoutLine: {'line': b'-- Up-to-date: /mnt/c/ETH/Master_Thesis/ros_ws/install/wheeled_robot/share/ament_index/resource_index/package_run_dependencies/wheeled_robot\n'}
+[16.296453] (-) TimerEvent: {}
+[16.305142] (wheeled_robot) StdoutLine: {'line': b'-- Installing: /mnt/c/ETH/Master_Thesis/ros_ws/install/wheeled_robot/share/ament_index/resource_index/parent_prefix_path/wheeled_robot\n'}
+[16.396635] (-) TimerEvent: {}
+[16.404409] (wheeled_robot) StdoutLine: {'line': b'-- Up-to-date: /mnt/c/ETH/Master_Thesis/ros_ws/install/wheeled_robot/share/wheeled_robot/environment/ament_prefix_path.sh\n'}
+[16.436415] (wheeled_robot) StdoutLine: {'line': b'-- Installing: /mnt/c/ETH/Master_Thesis/ros_ws/install/wheeled_robot/share/wheeled_robot/environment/ament_prefix_path.dsv\n'}
+[16.496809] (-) TimerEvent: {}
+[16.520673] (wheeled_robot) StdoutLine: {'line': b'-- Up-to-date: /mnt/c/ETH/Master_Thesis/ros_ws/install/wheeled_robot/share/wheeled_robot/environment/path.sh\n'}
+[16.549640] (wheeled_robot) StdoutLine: {'line': b'-- Installing: /mnt/c/ETH/Master_Thesis/ros_ws/install/wheeled_robot/share/wheeled_robot/environment/path.dsv\n'}
+[16.596987] (-) TimerEvent: {}
+[16.639236] (wheeled_robot) StdoutLine: {'line': b'-- Up-to-date: /mnt/c/ETH/Master_Thesis/ros_ws/install/wheeled_robot/share/wheeled_robot/local_setup.bash\n'}
+[16.665804] (wheeled_robot) StdoutLine: {'line': b'-- Up-to-date: /mnt/c/ETH/Master_Thesis/ros_ws/install/wheeled_robot/share/wheeled_robot/local_setup.sh\n'}
+[16.692245] (wheeled_robot) StdoutLine: {'line': b'-- Up-to-date: /mnt/c/ETH/Master_Thesis/ros_ws/install/wheeled_robot/share/wheeled_robot/local_setup.zsh\n'}
+[16.697079] (-) TimerEvent: {}
+[16.720974] (wheeled_robot) StdoutLine: {'line': b'-- Installing: /mnt/c/ETH/Master_Thesis/ros_ws/install/wheeled_robot/share/wheeled_robot/local_setup.dsv\n'}
+[16.797243] (-) TimerEvent: {}
+[16.801979] (wheeled_robot) StdoutLine: {'line': b'-- Installing: /mnt/c/ETH/Master_Thesis/ros_ws/install/wheeled_robot/share/wheeled_robot/package.dsv\n'}
+[16.896429] (wheeled_robot) StdoutLine: {'line': b'-- Up-to-date: /mnt/c/ETH/Master_Thesis/ros_ws/install/wheeled_robot/share/ament_index/resource_index/packages/wheeled_robot\n'}
+[16.897704] (-) TimerEvent: {}
+[16.927134] (wheeled_robot) StdoutLine: {'line': b'-- Up-to-date: /mnt/c/ETH/Master_Thesis/ros_ws/install/wheeled_robot/share/wheeled_robot/cmake/wheeled_robotConfig.cmake\n'}
+[16.953039] (wheeled_robot) StdoutLine: {'line': b'-- Up-to-date: /mnt/c/ETH/Master_Thesis/ros_ws/install/wheeled_robot/share/wheeled_robot/cmake/wheeled_robotConfig-version.cmake\n'}
+[16.979214] (wheeled_robot) StdoutLine: {'line': b'-- Up-to-date: /mnt/c/ETH/Master_Thesis/ros_ws/install/wheeled_robot/share/wheeled_robot/package.xml\n'}
+[16.997900] (-) TimerEvent: {}
+[17.007290] (wheeled_robot) CommandEnded: {'returncode': 0}
+[17.098065] (-) TimerEvent: {}
+[17.198789] (-) TimerEvent: {}
+[17.299676] (-) TimerEvent: {}
+[17.400619] (-) TimerEvent: {}
+[17.501214] (-) TimerEvent: {}
+[17.601811] (-) TimerEvent: {}
+[17.702365] (-) TimerEvent: {}
+[17.737370] (wheeled_robot) JobEnded: {'identifier': 'wheeled_robot', 'rc': 0}
+[17.747175] (-) EventReactorShutdown: {}

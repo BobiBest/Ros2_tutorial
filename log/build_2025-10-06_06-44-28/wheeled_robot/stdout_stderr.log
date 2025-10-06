@@ -1,0 +1,56 @@
+[0mCMake Error: The current CMakeCache.txt directory /mnt/c/ETH/Master_Thesis/git/claudio/build/wheeled_robot/CMakeCache.txt is different than the directory /mnt/c/ETH/Master_Thesis/ros_ws/build/wheeled_robot where CMakeCache.txt was created. This may result in binaries being created in the wrong place. If you are not sure, reedit the CMakeCache.txt[0m
+-- Found ament_cmake: 1.3.12 (/opt/ros/humble/share/ament_cmake/cmake)
+-- Found geometry_msgs: 4.9.0 (/opt/ros/humble/share/geometry_msgs/cmake)
+-- Found rosidl_generator_c: 3.1.7 (/opt/ros/humble/share/rosidl_generator_c/cmake)
+-- Found rosidl_adapter: 3.1.7 (/opt/ros/humble/share/rosidl_adapter/cmake)
+-- Found rosidl_generator_cpp: 3.1.7 (/opt/ros/humble/share/rosidl_generator_cpp/cmake)
+-- Using all available rosidl_typesupport_c: rosidl_typesupport_fastrtps_c;rosidl_typesupport_introspection_c
+-- Using all available rosidl_typesupport_cpp: rosidl_typesupport_fastrtps_cpp;rosidl_typesupport_introspection_cpp
+-- Found rclcpp: 16.0.14 (/opt/ros/humble/share/rclcpp/cmake)
+-- Found rmw_implementation_cmake: 6.1.2 (/opt/ros/humble/share/rmw_implementation_cmake/cmake)
+-- Found rmw_fastrtps_cpp: 6.2.8 (/opt/ros/humble/share/rmw_fastrtps_cpp/cmake)
+-- Using RMW implementation 'rmw_fastrtps_cpp' as default
+-- Found ament_lint_auto: 0.12.14 (/opt/ros/humble/share/ament_lint_auto/cmake)
+-- Added test 'cppcheck' to perform static code analysis on C / C++ code
+-- Configured cppcheck include dirs: 
+-- Configured cppcheck exclude dirs and/or files: 
+-- Added test 'flake8' to check Python code syntax and style conventions
+-- Added test 'lint_cmake' to check CMake code style
+-- Added test 'pep257' to check Python code against some of the docstring style conventions in PEP 257
+-- Added test 'uncrustify' to check C / C++ code style
+-- Configured uncrustify additional arguments: 
+-- Added test 'xmllint' to check XML markup files
+-- Configuring done
+-- Generating done
+-- Build files have been written to: /mnt/c/ETH/Master_Thesis/ros_ws/build/wheeled_robot
+[35m[1mConsolidate compiler generated dependencies of target diff_drive_publisher[0m
+[100%] Built target diff_drive_publisher
+-- Install configuration: ""
+-- Up-to-date: /mnt/c/ETH/Master_Thesis/ros_ws/install/wheeled_robot/share/wheeled_robot/launch
+-- Up-to-date: /mnt/c/ETH/Master_Thesis/ros_ws/install/wheeled_robot/share/wheeled_robot/launch/gazebo.launch.py
+-- Up-to-date: /mnt/c/ETH/Master_Thesis/ros_ws/install/wheeled_robot/share/wheeled_robot/urdf
+-- Up-to-date: /mnt/c/ETH/Master_Thesis/ros_ws/install/wheeled_robot/share/wheeled_robot/urdf/cybertruck.urdf.xacro
+-- Up-to-date: /mnt/c/ETH/Master_Thesis/ros_ws/install/wheeled_robot/share/wheeled_robot/config
+-- Up-to-date: /mnt/c/ETH/Master_Thesis/ros_ws/install/wheeled_robot/share/wheeled_robot/config/diff_drive_controller.yaml
+-- Up-to-date: /mnt/c/ETH/Master_Thesis/ros_ws/install/wheeled_robot/share/wheeled_robot/config/plotjuggler_layout.xml
+-- Up-to-date: /mnt/c/ETH/Master_Thesis/ros_ws/install/wheeled_robot/share/wheeled_robot/meshes
+-- Up-to-date: /mnt/c/ETH/Master_Thesis/ros_ws/install/wheeled_robot/share/wheeled_robot/meshes/body.STL
+-- Up-to-date: /mnt/c/ETH/Master_Thesis/ros_ws/install/wheeled_robot/share/wheeled_robot/meshes/LICENSE.pdf
+-- Up-to-date: /mnt/c/ETH/Master_Thesis/ros_ws/install/wheeled_robot/share/wheeled_robot/meshes/wheel.STL
+-- Up-to-date: /mnt/c/ETH/Master_Thesis/ros_ws/install/wheeled_robot/share/wheeled_robot/meshes/window.STL
+-- Up-to-date: /mnt/c/ETH/Master_Thesis/ros_ws/install/wheeled_robot/lib/wheeled_robot/diff_drive_publisher
+-- Up-to-date: /mnt/c/ETH/Master_Thesis/ros_ws/install/wheeled_robot/share/ament_index/resource_index/package_run_dependencies/wheeled_robot
+-- Installing: /mnt/c/ETH/Master_Thesis/ros_ws/install/wheeled_robot/share/ament_index/resource_index/parent_prefix_path/wheeled_robot
+-- Up-to-date: /mnt/c/ETH/Master_Thesis/ros_ws/install/wheeled_robot/share/wheeled_robot/environment/ament_prefix_path.sh
+-- Installing: /mnt/c/ETH/Master_Thesis/ros_ws/install/wheeled_robot/share/wheeled_robot/environment/ament_prefix_path.dsv
+-- Up-to-date: /mnt/c/ETH/Master_Thesis/ros_ws/install/wheeled_robot/share/wheeled_robot/environment/path.sh
+-- Installing: /mnt/c/ETH/Master_Thesis/ros_ws/install/wheeled_robot/share/wheeled_robot/environment/path.dsv
+-- Up-to-date: /mnt/c/ETH/Master_Thesis/ros_ws/install/wheeled_robot/share/wheeled_robot/local_setup.bash
+-- Up-to-date: /mnt/c/ETH/Master_Thesis/ros_ws/install/wheeled_robot/share/wheeled_robot/local_setup.sh
+-- Up-to-date: /mnt/c/ETH/Master_Thesis/ros_ws/install/wheeled_robot/share/wheeled_robot/local_setup.zsh
+-- Installing: /mnt/c/ETH/Master_Thesis/ros_ws/install/wheeled_robot/share/wheeled_robot/local_setup.dsv
+-- Installing: /mnt/c/ETH/Master_Thesis/ros_ws/install/wheeled_robot/share/wheeled_robot/package.dsv
+-- Up-to-date: /mnt/c/ETH/Master_Thesis/ros_ws/install/wheeled_robot/share/ament_index/resource_index/packages/wheeled_robot
+-- Up-to-date: /mnt/c/ETH/Master_Thesis/ros_ws/install/wheeled_robot/share/wheeled_robot/cmake/wheeled_robotConfig.cmake
+-- Up-to-date: /mnt/c/ETH/Master_Thesis/ros_ws/install/wheeled_robot/share/wheeled_robot/cmake/wheeled_robotConfig-version.cmake
+-- Up-to-date: /mnt/c/ETH/Master_Thesis/ros_ws/install/wheeled_robot/share/wheeled_robot/package.xml
